@@ -1,0 +1,1220 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+ <title>Reporte de pruebas - Tarea 4</title>
+ <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/css/spark-style.css" rel="stylesheet" />
+ <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/js/jsontree.js"></script>
+ <style></style>
+</head>
+<body class="spa  standard">
+ <div class="app">
+  <div class="layout">
+   <div class="header navbar">
+ <div class="vheader">
+  <div class="nav-logo">
+   <a href="#">
+	 <div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c43b89d03a7c43dae8bb8f0f078bad1997af6b3b/commons/img/logo.png')"></div>
+   </a>
+  </div>
+  <ul class="nav-left">
+   <li class="search-box">
+	<a class="search-toggle" href="#"><i class="search-icon fa fa-search"></i><i class="search-icon-close fa fa-close"></i></a>
+   </li>
+   <li class="search-input">
+    <input id="search-tests" class="form-control" type="text" placeholder="Search...">
+   </li>
+  </ul>
+  <ul class="nav-right">
+   <li class="m-r-10"><a href="#"><span class="badge badge-primary">Pruebas Selenium - Gestor de Productos</span></a></li>
+   <li class="m-r-10">
+    <a href="#"><span class="badge badge-primary">11/30/2026 7:55:43 PM</span></a>
+   </li>
+  </ul>
+ </div>
+</div>
+   <div class="side-nav">
+ <div class="side-nav-inner">
+  <ul class="side-nav-menu">
+   <li class="nav-item dropdown" onclick="toggleView('test-view')">
+    <a id="nav-test" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-list"></i></span>
+    </a>
+   </li>
+   <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+    <a id="nav-dashboard" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-bar-chart"></i></span>
+    </a>
+   </li>
+  </ul>
+ </div>
+</div>
+
+   <div class="vcontainer">
+    <div class="main-content">
+     
+
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+      <ul class="tools pull-left">
+        <li><a href="#"><span class="font-size-14">Tests</span></a></li>
+      </ul>
+      <ul class="tools text-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+          <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+ <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>             <div class="dropdown-divider"></div>
+            <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item" status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU1_Login_CaminoFeliz</p>
+            <p class="text-sm">
+              <span>7:55:48 PM</span> / <span>1592.88 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU1_Login_CaminoFeliz</h5>
+                  <span class='badge badge-success'>11/30/2026 7:55:48 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:55:49 PM</span>
+                  <span class='badge badge-default'>1592.88 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:55:48</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:55:49</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU1_Login_CaminoFeliz.png' src="Capturas/HU1_Login_CaminoFeliz.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU1_Login_Limites</p>
+            <p class="text-sm">
+              <span>7:55:50 PM</span> / <span>1520.39 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU1_Login_Limites</h5>
+                  <span class='badge badge-success'>11/30/2026 7:55:50 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:55:52 PM</span>
+                  <span class='badge badge-default'>1520.39 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:55:50</td>
+        <td>
+Campos vacíos        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:55:51</td>
+        <td>
+Usuario lleno y contraseña vacía        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:55:52</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU1_Login_Limites.png' src="Capturas/HU1_Login_Limites.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU1_Login_Negativa</p>
+            <p class="text-sm">
+              <span>7:55:53 PM</span> / <span>1638.87 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU1_Login_Negativa</h5>
+                  <span class='badge badge-success'>11/30/2026 7:55:53 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:55:54 PM</span>
+                  <span class='badge badge-default'>1638.87 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:55:53</td>
+        <td>
+Login con contraseña incorrecta        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:55:54</td>
+        <td>
+Abrir el inventario sin sesión        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:55:54</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU1_Login_Negativa.png' src="Capturas/HU1_Login_Negativa.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU2_Crear_CaminoFeliz</p>
+            <p class="text-sm">
+              <span>7:55:55 PM</span> / <span>3397.82 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU2_Crear_CaminoFeliz</h5>
+                  <span class='badge badge-success'>11/30/2026 7:55:55 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:55:59 PM</span>
+                  <span class='badge badge-default'>3397.82 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:55:55</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:55:57</td>
+        <td>
+Crear producto Teclado / 3500 / 10        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:55:59</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU2_Crear_CaminoFeliz.png' src="Capturas/HU2_Crear_CaminoFeliz.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU2_Crear_Limites</p>
+            <p class="text-sm">
+              <span>7:56:00 PM</span> / <span>13966.78 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU2_Crear_Limites</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:00 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:14 PM</span>
+                  <span class='badge badge-default'>13966.78 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:00</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:01</td>
+        <td>
+Valores mínimos y máximos válidos        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:01</td>
+        <td>
+Crear producto A / 0.01 / 0        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:03</td>
+        <td>
+Crear producto AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA / 1000000 / 10000        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:05</td>
+        <td>
+Valores justo fuera del límite        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:14</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU2_Crear_Limites.png' src="Capturas/HU2_Crear_Limites.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU2_Crear_Negativa</p>
+            <p class="text-sm">
+              <span>7:56:15 PM</span> / <span>8118.66 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU2_Crear_Negativa</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:15 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:23 PM</span>
+                  <span class='badge badge-default'>8118.66 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:15</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:23</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU2_Crear_Negativa.png' src="Capturas/HU2_Crear_Negativa.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU3_Consultar_CaminoFeliz</p>
+            <p class="text-sm">
+              <span>7:56:24 PM</span> / <span>5168.8 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU3_Consultar_CaminoFeliz</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:24 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:29 PM</span>
+                  <span class='badge badge-default'>5168.8 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:24</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:25</td>
+        <td>
+Crear producto Monitor / 100.5 / 4        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:27</td>
+        <td>
+Crear producto Laptop / 45000 / 2        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:29</td>
+        <td>
+Recargar la página        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:29</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU3_Consultar_CaminoFeliz.png' src="Capturas/HU3_Consultar_CaminoFeliz.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU3_Consultar_Limites</p>
+            <p class="text-sm">
+              <span>7:56:30 PM</span> / <span>5127.38 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU3_Consultar_Limites</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:30 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:35 PM</span>
+                  <span class='badge badge-default'>5127.38 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:30</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:31</td>
+        <td>
+Crear producto A / 0.01 / 0        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:33</td>
+        <td>
+Crear producto CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC / 1000000 / 10000        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:35</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU3_Consultar_Limites.png' src="Capturas/HU3_Consultar_Limites.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU3_Consultar_Negativa</p>
+            <p class="text-sm">
+              <span>7:56:36 PM</span> / <span>1579.86 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU3_Consultar_Negativa</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:36 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:37 PM</span>
+                  <span class='badge badge-default'>1579.86 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:36</td>
+        <td>
+Ver la tabla sin sesión        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:36</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:37</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU3_Consultar_Negativa.png' src="Capturas/HU3_Consultar_Negativa.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU4_Editar_CaminoFeliz</p>
+            <p class="text-sm">
+              <span>7:56:38 PM</span> / <span>4654.35 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU4_Editar_CaminoFeliz</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:38 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:43 PM</span>
+                  <span class='badge badge-default'>4654.35 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:38</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:40</td>
+        <td>
+Crear producto Teclado / 3500 / 10        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:43</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU4_Editar_CaminoFeliz.png' src="Capturas/HU4_Editar_CaminoFeliz.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU4_Editar_Limites</p>
+            <p class="text-sm">
+              <span>7:56:44 PM</span> / <span>8190.85 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU4_Editar_Limites</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:44 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:52 PM</span>
+                  <span class='badge badge-default'>8190.85 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:44</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:45</td>
+        <td>
+Crear producto Teclado / 3500 / 10        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:47</td>
+        <td>
+Actualizar con los valores máximos        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:49</td>
+        <td>
+Intentar pasarse del precio máximo        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:51</td>
+        <td>
+Actualizar con los valores mínimos        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:52</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU4_Editar_Limites.png' src="Capturas/HU4_Editar_Limites.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU4_Editar_Negativa</p>
+            <p class="text-sm">
+              <span>7:56:53 PM</span> / <span>5522.09 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU4_Editar_Negativa</h5>
+                  <span class='badge badge-success'>11/30/2026 7:56:53 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:56:59 PM</span>
+                  <span class='badge badge-default'>5522.09 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:53</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:55</td>
+        <td>
+Crear producto Teclado / 3500 / 10        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:56:58</td>
+        <td>
+Cancelar la edición        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:56:59</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU4_Editar_Negativa.png' src="Capturas/HU4_Editar_Negativa.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU5_Eliminar_CaminoFeliz</p>
+            <p class="text-sm">
+              <span>7:57:00 PM</span> / <span>4162.37 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU5_Eliminar_CaminoFeliz</h5>
+                  <span class='badge badge-success'>11/30/2026 7:57:00 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:57:04 PM</span>
+                  <span class='badge badge-default'>4162.37 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:00</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:01</td>
+        <td>
+Crear producto Teclado / 3500 / 10        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:57:04</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU5_Eliminar_CaminoFeliz.png' src="Capturas/HU5_Eliminar_CaminoFeliz.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU5_Eliminar_Limites</p>
+            <p class="text-sm">
+              <span>7:57:05 PM</span> / <span>6861.42 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU5_Eliminar_Limites</h5>
+                  <span class='badge badge-success'>11/30/2026 7:57:05 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:57:11 PM</span>
+                  <span class='badge badge-default'>6861.42 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:05</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:06</td>
+        <td>
+Crear producto Primero / 100 / 1        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:08</td>
+        <td>
+Crear producto Segundo / 200 / 2        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:10</td>
+        <td>
+Eliminar uno de dos productos        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:11</td>
+        <td>
+Eliminar el último producto        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:57:11</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU5_Eliminar_Limites.png' src="Capturas/HU5_Eliminar_Limites.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="15"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">HU5_Eliminar_Negativa</p>
+            <p class="text-sm">
+              <span>7:57:12 PM</span> / <span>4144.27 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">HU5_Eliminar_Negativa</h5>
+                  <span class='badge badge-success'>11/30/2026 7:57:12 PM</span>
+                  <span class='badge badge-danger'>11/30/2026 7:57:17 PM</span>
+                  <span class='badge badge-default'>4144.27 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:12</td>
+        <td>
+Inicio de sesión con admin / 1234        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:14</td>
+        <td>
+Crear producto Teclado / 3500 / 10        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Nov 30, 2026 19:57:16</td>
+        <td>
+Cancelar la confirmación de eliminación        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Nov 30, 2026 19:57:17</td>
+        <td>
+Prueba exitosa
+  <div class="row mb-3">
+   <div class="col-md-3">
+     <img data-featherlight='Capturas/HU5_Eliminar_Negativa.png' src="Capturas/HU5_Eliminar_Negativa.png">
+  </div>
+ </div>
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="test-content scrollable">
+    <div class="test-content-tools">
+      <ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+    </div>
+    <div class="test-content-detail"><div class="detail-body"></div></div>
+  </div>
+</div>
+
+     
+
+<div class="container-fluid p-4 view dashboard-view">
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Started</p>
+          <h3>11/30/2026 7:55:43 PM</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Ended</p>
+          <h3>11/30/2026 7:57:17 PM</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-pass">Tests Passed</p>
+          <h3>15</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-fail">Tests Failed</p>
+          <h3>0</h3>
+      </div></div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Tests</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='parent-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='1%'>
+            <b>15</b> tests passed
+            </small>
+          </div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> tests failed, 
+            <b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Log events</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='events-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='0%'><b>15</b> events passed</small></div>
+          <div>
+            <small data-tooltip='0%'><b>0</b> events failed, 
+            <b data-tooltip='%'>42</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row"><div class="col-md-12">
+    <div class="card"><div class="card-header"><p>Timeline</p></div>
+      <div class="card-body pt-0"><div>
+        <canvas id="timeline" height="120"></canvas>
+      </div></div>
+    </div>
+  </div></div>
+  <script>
+	var timeline = { "HU1_Login_CaminoFeliz":1592.8766,"HU1_Login_Limites":1520.3895,"HU1_Login_Negativa":1638.8695,"HU2_Crear_CaminoFeliz":3397.8202,"HU2_Crear_Limites":13966.7844,"HU2_Crear_Negativa":8118.664,"HU3_Consultar_CaminoFeliz":5168.8015,"HU3_Consultar_Limites":5127.3837,"HU3_Consultar_Negativa":1579.8623,"HU4_Editar_CaminoFeliz":4654.3538,"HU4_Editar_Limites":8190.8532,"HU4_Editar_Negativa":5522.0912,"HU5_Eliminar_CaminoFeliz":4162.3659,"HU5_Eliminar_Limites":6861.4249,"HU5_Eliminar_Negativa":4144.2683 };
+  </script>
+  <div class="row">
+      <div class="col-md-4 sysenv-container">
+      <div class="card">
+        <div class="card-header"><p>System/Environment</p></div>
+        <div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+          <thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Navegador</td>
+              <td>Google Chrome</td>
+            </tr>
+            <tr>
+              <td>Lenguaje</td>
+              <td>C# + NUnit + Selenium WebDriver</td>
+            </tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  var statusGroup = {
+    parentCount: 15,
+    childCount: 0,
+    grandChildCount: 0,
+    eventsCount: 57,
+
+passParent:15,failParent:0,warningParent:0,skipParent:0,    
+passChild:0,failChild:0,warningChild:0,skipChild:0,infoChild:0,    
+passGrandChild:0,failGrandChild:0,warningGrandChild:0,skipGrandChild:0,infoGrandChild:0,    
+passEvents:15,failEvents:0,warningEvents:0,skipEvents:0,infoEvents:42,  };
+</script>
+
+    </div>
+   </div>
+  </div>
+ </div>
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/spark/js/spark-script.js"></script>
+<script type='text/javascript'></script>
+</body>
+</html>
